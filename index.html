@@ -1,0 +1,36 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Last Circuit</title>
+<meta name="claude:search" content="Last Circuit is a game for phone and computer where you steer a robot that shoots on its own, survive waves of rogue drones and defeat ten bosses to take their powers. Drag or use the keyboard to move and dash. Also called a survivors-like or boss rush game.">
+<style>
+  :root { color-scheme: dark; }
+  html, body { height: 100%; margin: 0; background: #14181f; overflow: hidden; }
+  #game { height: 100%; touch-action: none; user-select: none; -webkit-user-select: none; }
+  #panel {
+    position: fixed; inset: 0; overflow-y: auto; display: flex; flex-direction: column;
+    align-items: center; gap: 10px; padding-block: 24px;
+    background: rgba(20, 24, 31, 0.93); color: #e8ecf1; font-family: sans-serif; text-align: center;
+  }
+  #panel[hidden] { display: none; }
+  #panel > :first-child { margin-top: auto; }
+  #panel > :last-child { margin-bottom: auto; }
+  #panel p { margin: 0 24px; }
+  #panel h1 { margin: 0; font-size: 28px; }
+  #panel button {
+    flex-shrink: 0; width: 80%; max-width: 320px; padding: 14px; font-size: 17px;
+    background: #232a35; color: #e8ecf1; border: 1px solid #4fb3bf; border-radius: 6px;
+  }
+  #panel button:disabled { opacity: 0.5; }
+  #panel .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 320px; }
+  #panel .row button { width: 56px; padding: 10px 0; }
+</style>
+<div id="game"></div>
+<div id="panel" hidden></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/phaser/3.80.1/phaser.min.js"></script>
+<script src="sound.js"></script>
+<script src="save.js"></script>
+<script src="bosses.js"></script>
+<script src="powers.js"></script>
+<script src="draw.js"></script>
+<script src="game.js"></script>
